@@ -89,20 +89,105 @@ Native HTML + Inline CSS
 
 	<p style="font-size:17px;line-height:1.6;">CTLS uses status icons to show where a student is in the submission process. Knowing these icons makes it much easier to scan the Grading Center quickly.</p>
 
-	<div style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;border:1px solid #dddddd;border-left:6px solid #BB0000;border-radius:10px;padding:18px 20px;margin:14px 0;box-sizing:border-box;">
-		<div style="flex:0 0 70px;text-align:center;"><img src="https://teacherresources.cobbvirtualacademy.org/images/grading-basics/Ready%20to%20score%20icon.png" alt="Submitted status icon" style="max-width:55px;height:auto;"></div>
-		<div style="flex:1 1 500px;min-width:0;"><h3 style="margin:0 0 4px;font-size:20px;color:#000000;">Submitted</h3><p style="margin:0;font-size:16px;line-height:1.5;">The student submitted work that is ready to be graded.</p></div>
+	<div style="position:relative;border:1px solid #dddddd;border-left:6px solid #BB0000;border-radius:10px;padding:18px 20px;margin:14px 0;box-sizing:border-box;">
+		<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;min-height:46px;padding-right:96px;box-sizing:border-box;">
+			<div style="flex:0 0 70px;text-align:center;"><img src="https://teacherresources.cobbvirtualacademy.org/images/grading-basics/Ready%20to%20score%20icon.png" alt="Submitted status icon" style="max-width:55px;height:auto;"></div>
+			<div style="flex:1 1 110px;min-width:0;"><h3 style="margin:0 0 4px;font-size:20px;color:#000000;">Submitted</h3><p style="margin:0;font-size:16px;line-height:1.5;">The student submitted work that is ready to be graded.</p></div>
+		</div>
+		<details style="min-width:0;box-sizing:border-box;margin:0;font-size:17px;line-height:1.6;">
+			<summary aria-label="More about Submitted" style="position:absolute;top:18px;right:20px;display:list-item;direction:rtl;list-style-position:inside;cursor:pointer;background:#ffffff;border:1px solid #BB0000;color:#BB0000;border-radius:20px;padding:6px 12px;font-weight:700;font-size:14px;line-height:1.5;white-space:nowrap;"><span dir="ltr">More</span></summary>
+			<div style="padding:16px 0 0;box-sizing:border-box;">
+				<div style="border:1px solid #dddddd;border-radius:9px;overflow:hidden;">
+					<div style="display:flex;flex-wrap:wrap;border-bottom:1px solid #dddddd;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">An assignment is ready for grading</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;">Review and score the submission, provide feedback, and select <strong>Finish Student</strong> to save your work.</div>
+					</div>
+					<div style="display:flex;flex-wrap:wrap;border-bottom:1px solid #dddddd;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">A test or quiz was automatically scored</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;">Review the student’s responses even when CTLS calculates the grade. Manually score constructed-response questions and check whether spelling or capitalization caused an otherwise correct fill-in-the-blank response to be marked incorrect.</div>
+					</div>
+					<div style="display:flex;flex-wrap:wrap;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">Work arrives after it was marked Missing</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;">The Missing designation continues to override the grade with a zero. <strong>Uncheck Missing</strong> before recording the appropriate grade.<ul style="margin:8px 0 0;padding-left:22px;"><li style="margin-bottom:6px;"><strong>If the work qualifies for credit:</strong> Score the submission and provide feedback.</li><li><strong>If the work does not qualify for credit:</strong> Enter a zero and explain the reason in your feedback.</li></ul></div>
+					</div>
+				</div>
+			</div>
+		</details>
 	</div>
 
 
-	<div style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;border:1px solid #dddddd;border-left:6px solid #BB0000;border-radius:10px;padding:18px 20px;margin:14px 0;box-sizing:border-box;">
-		<div style="flex:0 0 70px;text-align:center;"><img src="https://teacherresources.cobbvirtualacademy.org/images/grading-basics/Missing%20icon.png" alt="Missing assignment status icon" style="max-width:55px;height:auto;"></div>
-		<div style="flex:1 1 500px;min-width:0;"><h3 style="margin:0 0 4px;font-size:20px;color:#000000;">Missing</h3><p style="margin:0;font-size:16px;line-height:1.5;">The due date has passed and the student did not submit work.</p></div>
+	<div style="position:relative;border:1px solid #dddddd;border-left:6px solid #BB0000;border-radius:10px;padding:18px 20px;margin:14px 0;box-sizing:border-box;">
+		<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;min-height:46px;padding-right:96px;box-sizing:border-box;">
+			<div style="flex:0 0 70px;text-align:center;"><img src="https://teacherresources.cobbvirtualacademy.org/images/grading-basics/Missing%20icon.png" alt="Missing assignment status icon" style="max-width:55px;height:auto;"></div>
+			<div style="flex:1 1 110px;min-width:0;"><h3 style="margin:0 0 4px;font-size:20px;color:#000000;">Missing</h3><p style="margin:0;font-size:16px;line-height:1.5;">The due date has passed and the student did not submit work.</p></div>
+		</div>
+		<details style="min-width:0;box-sizing:border-box;margin:0;font-size:17px;line-height:1.6;">
+			<summary aria-label="More about Missing" style="position:absolute;top:18px;right:20px;display:list-item;direction:rtl;list-style-position:inside;cursor:pointer;background:#ffffff;border:1px solid #BB0000;color:#BB0000;border-radius:20px;padding:6px 12px;font-weight:700;font-size:14px;line-height:1.5;white-space:nowrap;"><span dir="ltr">More</span></summary>
+			<div style="padding:16px 0 0;box-sizing:border-box;">
+				<div style="background:#f5f5f5;border-left:5px solid #BB0000;border-radius:8px;padding:16px 18px;margin:0 0 16px;box-sizing:border-box;"><p style="margin:0;"><strong>Remember:</strong> Applying Missing overrides the assignment score with a zero, even if the student has started or submitted work. With the correct grade sync settings in place, that zero also transfers to Synergy.</p></div>
+				<div style="border:1px solid #dddddd;border-radius:9px;overflow:hidden;">
+					<div style="display:flex;flex-wrap:wrap;border-bottom:1px solid #dddddd;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">The due date has passed with no submission</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;"><strong>Mark the coursework Missing.</strong> Do not manually enter a zero.</div>
+					</div>
+					<div style="display:flex;flex-wrap:wrap;border-bottom:1px solid #dddddd;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">There is still no submission, including at coursework deadlines</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;"><strong>Keep the Missing designation in place.</strong></div>
+					</div>
+					<div style="display:flex;flex-wrap:wrap;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">The student submits after Missing was applied</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;"><strong>Remove the Missing designation</strong> and review the submission. Follow the guidance under Submitted to determine whether to award credit or enter a zero with feedback.</div>
+					</div>
+				</div>
+			</div>
+		</details>
 	</div>
 
-	<div style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;border:1px solid #dddddd;border-left:6px solid #BB0000;border-radius:10px;padding:18px 20px;margin:14px 0;box-sizing:border-box;">
-		<div style="flex:0 0 70px;text-align:center;"><img src="https://teacherresources.cobbvirtualacademy.org/images/grading-basics/In%20Progress%20icon.png" alt="In Progress assignment status icon" style="max-width:55px;height:auto;"></div>
-		<div style="flex:1 1 500px;min-width:0;"><h3 style="margin:0 0 4px;font-size:20px;color:#000000;">In Progress</h3><p style="margin:0;font-size:16px;line-height:1.5;">The student has started the assignment but has not submitted it.</p></div>
+	<div style="position:relative;border:1px solid #dddddd;border-left:6px solid #BB0000;border-radius:10px;padding:18px 20px;margin:14px 0;box-sizing:border-box;">
+		<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;min-height:46px;padding-right:96px;box-sizing:border-box;">
+			<div style="flex:0 0 70px;text-align:center;"><img src="https://teacherresources.cobbvirtualacademy.org/images/grading-basics/In%20Progress%20icon.png" alt="In Progress assignment status icon" style="max-width:55px;height:auto;"></div>
+			<div style="flex:1 1 110px;min-width:0;"><h3 style="margin:0 0 4px;font-size:20px;color:#000000;">In Progress</h3><p style="margin:0;font-size:16px;line-height:1.5;">The student has started the assignment but has not submitted it.</p></div>
+		</div>
+		<details style="min-width:0;box-sizing:border-box;margin:0;font-size:17px;line-height:1.6;">
+			<summary aria-label="More about In Progress" style="position:absolute;top:18px;right:20px;display:list-item;direction:rtl;list-style-position:inside;cursor:pointer;background:#ffffff;border:1px solid #BB0000;color:#BB0000;border-radius:20px;padding:6px 12px;font-weight:700;font-size:14px;line-height:1.5;white-space:nowrap;"><span dir="ltr">More</span></summary>
+			<div style="padding:16px 0 0;box-sizing:border-box;">
+				<div style="border:1px solid #dddddd;border-radius:9px;overflow:hidden;">
+					<div style="display:flex;flex-wrap:wrap;border-bottom:1px solid #dddddd;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">Before the due date: work is started but not submitted</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;">Reach out as the deadline approaches. Let the student know that CTLS shows the assignment as started and remind them to submit it when they are ready for their work to be graded.</div>
+					</div>
+					<div style="display:flex;flex-wrap:wrap;border-bottom:1px solid #dddddd;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">After the due date: work remains unsubmitted</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;"><strong>Mark the assignment Missing</strong> and notify the student that it has not been submitted. For discussions, follow the exception below.</div>
+					</div>
+					<div style="display:flex;flex-wrap:wrap;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">The student reports a submission issue</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;">Request screenshots of what the student sees and notify your department lead at <a href="mailto:cvateachersupport@cobbk12.org" style="color:#BB0000;text-decoration:underline;font-weight:700;overflow-wrap:anywhere;">cvateachersupport@cobbk12.org</a>.</div>
+					</div>
+				</div>
+				<div style="background:#fff6f6;border:1px solid #e3bcbc;border-left:6px solid #BB0000;border-radius:10px;padding:18px;margin:18px 0;box-sizing:border-box;">
+					<h4 style="margin:0 0 8px;font-family:Oswald,Arial,sans-serif;font-size:21px;color:#BB0000;">Exception: Discussion Posts</h4>
+					<p style="margin:0 0 14px;">An In Progress discussion requires a different approach <strong>only after the discussion’s due date has passed.</strong> Use the applicable grading expectations below.</p>
+					<div style="border:1px solid #dddddd;border-radius:9px;overflow:hidden;">
+					<div style="display:flex;flex-wrap:wrap;border-bottom:1px solid #dddddd;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">A rubric or published grading criteria are provided</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;"><strong>Grade using the rubric or criteria.</strong> Deduct points for any required replies the student did not complete.</div>
+					</div>
+					<div style="display:flex;flex-wrap:wrap;">
+						<div style="flex:1 1 235px;min-width:0;background:#f5f5f5;padding:14px 16px;box-sizing:border-box;font-weight:700;">No rubric or published grading criteria are provided</div>
+						<div style="flex:2 1 380px;min-width:0;padding:14px 16px;box-sizing:border-box;"><strong>Follow the grading guidelines established by your department lead.</strong></div>
+					</div>
+				</div>
+				</div>
+				<div style="border:1px solid #dddddd;border-radius:9px;padding:16px;text-align:center;box-sizing:border-box;">
+					<div style="display:flex;flex-direction:column;align-items:center;gap:8px;margin:0 auto 12px;">
+						<img src="https://teacherresources.cobbvirtualacademy.org/images/grading-basics/Missing%20icon.png" alt="" style="display:block;width:55px;height:auto;">
+						<img src="https://teacherresources.cobbvirtualacademy.org/images/grading-basics/In%20Progress%20icon.png" alt="" style="display:block;width:55px;height:auto;">
+					</div>
+					<p style="margin:0;font-weight:700;">Seeing Missing and In Progress together is expected when work has been started but remains unsubmitted after the due date.</p>
+				</div>
+			</div>
+		</details>
 	</div>
 
 	<div style="background:#f7f7f7;border-radius:12px;padding:26px;margin:32px 0;box-sizing:border-box;">
