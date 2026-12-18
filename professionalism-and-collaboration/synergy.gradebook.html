@@ -237,6 +237,29 @@
     .cva-faq-img-grid { grid-template-columns: 1fr; }
     .cva-footer { font-size: 18px; }
   }
+
+  /* Image enlargement: original image dimensions and layout remain unchanged. */
+  .cva-wrap img[data-cva-enlarge] { cursor: zoom-in; }
+  .cva-wrap img[data-cva-enlarge]:focus-visible { outline: 3px solid #bb0000; outline-offset: 3px; }
+  #cva-image-viewer {
+    box-sizing: border-box; width: fit-content; max-width: calc(100vw - 24px);
+    max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px);
+    margin: auto; padding: 12px; border: 0; border-radius: 12px;
+    background: #ffffff; color: #222222; overflow: auto;
+  }
+  #cva-image-viewer::backdrop { background: rgba(0, 0, 0, .82); }
+  #cva-image-viewer-close {
+    display: block; margin: 0 0 8px auto; width: 44px; height: 44px;
+    padding: 0; border: 0; border-radius: 50%; background: #bb0000;
+    color: #ffffff; font: 30px/1 Arial, sans-serif; cursor: pointer;
+  }
+  #cva-image-viewer-close:focus-visible { outline: 3px solid #222222; outline-offset: 3px; }
+  #cva-image-viewer-img {
+    display: block; width: auto; height: auto;
+    max-width: calc(100vw - 48px);
+    max-height: calc(100vh - 110px); max-height: calc(100dvh - 110px);
+    object-fit: contain; margin: 0 auto;
+  }
 </style>
 </head>
 <body style="margin: 0; padding-top: 72px; background: #ffffff;">
@@ -732,5 +755,66 @@
 </div><!-- /.cva-wrap -->
 
 <script src="../nav.js"></script>
+
+<!-- Shared click-to-enlarge viewer -->
+<dialog id="cva-image-viewer" aria-label="Enlarged image">
+  <button id="cva-image-viewer-close" type="button" aria-label="Close enlarged image" autofocus>&times;</button>
+  <img id="cva-image-viewer-img" alt="">
+</dialog>
+<script>
+(function () {
+  'use strict';
+  const viewer = document.getElementById('cva-image-viewer');
+  const enlarged = document.getElementById('cva-image-viewer-img');
+  const close = document.getElementById('cva-image-viewer-close');
+  let trigger = null;
+
+  function showImage(image) {
+    const source = image.currentSrc || image.src;
+    if (!source) return;
+    if (typeof viewer.showModal !== 'function') {
+      window.open(source, '_blank', 'noopener,noreferrer');
+      return;
+    }
+    if (viewer.open) return;
+    trigger = image;
+    enlarged.alt = image.alt || '';
+    enlarged.src = source;
+    viewer.showModal();
+    close.focus();
+  }
+
+  document.querySelectorAll('.cva-wrap img').forEach(function (image) {
+    image.setAttribute('data-cva-enlarge', '');
+    image.setAttribute('role', 'button');
+    image.setAttribute('tabindex', '0');
+    image.setAttribute('aria-label', 'Enlarge image: ' + (image.alt || 'Screenshot'));
+    image.setAttribute('aria-haspopup', 'dialog');
+    image.addEventListener('click', function () { showImage(image); });
+    image.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        showImage(image);
+      }
+    });
+  });
+
+  close.addEventListener('click', function () { viewer.close(); });
+  viewer.addEventListener('click', function (event) {
+    if (event.target !== viewer) return;
+    const bounds = viewer.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right ||
+        event.clientY < bounds.top || event.clientY > bounds.bottom) {
+      viewer.close();
+    }
+  });
+  viewer.addEventListener('close', function () {
+    enlarged.removeAttribute('src');
+    enlarged.alt = '';
+    if (trigger && trigger.isConnected) trigger.focus({ preventScroll: true });
+    trigger = null;
+  });
+})();
+</script>
 </body>
 </html>
